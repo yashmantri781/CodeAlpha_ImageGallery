@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LUMINA — A curated editorial photography gallery showcasing Nature, Architecture, Travel, Animals, and Abstract visual stories." />
+  <title>LUMINA — Premium Interactive Image Gallery</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0c'/%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23d6b98c' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='4.5' stroke='%23d6b98c' stroke-width='1.5'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Editorial Serif + Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="LUMINA Home">
+        <svg class="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="16" cy="16" r="5.5" stroke="currentColor" stroke-width="1.5" />
+          <path d="M16 3v5M16 24v5M3 16h5M24 16h5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">LUMINA</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-search" id="header-search">
+          <button
+            type="button"
+            class="icon-btn search-toggle-btn"
+            id="search-toggle-btn"
+            aria-label="Toggle search"
+            aria-expanded="false"
+            aria-controls="header-search-input"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+            </svg>
+          </button>
+          <input
+            type="search"
+            id="header-search-input"
+            class="header-search-input"
+            placeholder="Search photos..."
+            aria-label="Search photographs by title, category, or keyword"
+          />
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <svg class="menu-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+          <svg class="menu-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=85"
+          alt=""
+          class="hero-bg-img"
+          onerror="this.style.display='none'"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow animate-fade-up">Editorial Visual Archive</p>
+        <h1 class="hero-title animate-fade-up delay-1" id="hero-title">
+          Explore the World Through a Lens
+        </h1>
+        <p class="hero-subtitle animate-fade-up delay-2">
+          A curated exhibition of light, shadow, and fleeting stillness—capturing untouched landscapes, architectural geometry, and quiet moments across continents.
+        </p>
+        <div class="hero-cta-group animate-fade-up delay-3">
+          <a href="#gallery" class="btn btn-primary">
+            <span>Explore Gallery</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#collections" class="btn btn-ghost">View Collections</a>
+        </div>
+      </div>
+
+      <a href="#gallery" class="scroll-indicator" aria-label="Scroll to gallery">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Curated Collections Section -->
+    <section class="collections-section" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Curated Series</p>
+            <h2 class="section-title" id="collections-heading">Visual Disciplines</h2>
+          </div>
+          <p class="section-desc">
+            Select a discipline to filter the archive by mood, subject, and compositional focus.
+          </p>
+        </div>
+
+        <div class="collections-grid">
+          <button type="button" class="collection-card" data-collection="Nature">
+            <img
+              src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80"
+              alt="Misty mountain peaks in Nature collection"
+              loading="lazy"
+              onerror="this.src='assets/images/fallback.svg'"
+            />
+            <div class="collection-card-overlay">
+              <span class="collection-tag">05 Works</span>
+              <h3>Nature</h3>
+            </div>
+          </button>
+
+          <button type="button" class="collection-card" data-collection="Architecture">
+            <img
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=80"
+              alt="Modern glass facade in Architecture collection"
+              loading="lazy"
+              onerror="this.src='assets/images/fallback.svg'"
+            />
+            <div class="collection-card-overlay">
+              <span class="collection-tag">05 Works</span>
+              <h3>Architecture</h3>
+            </div>
+          </button>
+
+          <button type="button" class="collection-card" data-collection="Travel">
+            <img
+              src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=80"
+              alt="Parisian twilight street in Travel collection"
+              loading="lazy"
+              onerror="this.src='assets/images/fallback.svg'"
+            />
+            <div class="collection-card-overlay">
+              <span class="collection-tag">05 Works</span>
+              <h3>Travel</h3>
+            </div>
+          </button>
+
+          <button type="button" class="collection-card" data-collection="Animals">
+            <img
+              src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=700&q=80"
+              alt="Wild fox portrait in Animals collection"
+              loading="lazy"
+              onerror="this.src='assets/images/fallback.svg'"
+            />
+            <div class="collection-card-overlay">
+              <span class="collection-tag">05 Works</span>
+              <h3>Animals</h3>
+            </div>
+          </button>
+
+          <button type="button" class="collection-card" data-collection="Abstract">
+            <img
+              src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=700&q=80"
+              alt="Minimalist light waves in Abstract collection"
+              loading="lazy"
+              onerror="this.src='assets/images/fallback.svg'"
+            />
+            <div class="collection-card-overlay">
+              <span class="collection-tag">04 Works</span>
+              <h3>Abstract</h3>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Image Gallery Section -->
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="gallery-top">
+          <div>
+            <p class="section-eyebrow">Exhibition</p>
+            <h2 class="section-title" id="gallery-heading">The Gallery</h2>
+          </div>
+
+          <!-- Gallery Search Bar -->
+          <div class="gallery-search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <input
+              type="search"
+              id="gallery-search-input"
+              class="gallery-search-input"
+              placeholder="Search by title, category, or keyword..."
+              aria-label="Filter gallery by title, category, or keyword"
+            />
+            <button
+              type="button"
+              id="clear-search-btn"
+              class="clear-search-btn hidden"
+              aria-label="Clear search"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" role="toolbar" aria-label="Filter photographs by category">
+          <div class="filter-buttons" id="filter-buttons">
+            <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-category="Nature" aria-pressed="false">Nature</button>
+            <button type="button" class="filter-btn" data-category="Architecture" aria-pressed="false">Architecture</button>
+            <button type="button" class="filter-btn" data-category="Travel" aria-pressed="false">Travel</button>
+            <button type="button" class="filter-btn" data-category="Animals" aria-pressed="false">Animals</button>
+            <button type="button" class="filter-btn" data-category="Abstract" aria-pressed="false">Abstract</button>
+            <button type="button" class="filter-btn filter-btn-favorites" data-category="Favorites" aria-pressed="false">
+              <svg class="heart-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+              <span>Favorites</span>
+              <span class="favorites-count" id="favorites-count">0</span>
+            </button>
+          </div>
+          <p class="results-meta" id="results-meta" aria-live="polite">Showing 24 photographs</p>
+        </div>
+
+        <!-- Masonry Gallery Grid -->
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+
+        <!-- Friendly Empty State -->
+        <div class="empty-state hidden" id="empty-state" role="status">
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="10" width="36" height="28" rx="3" />
+              <circle cx="17" cy="20" r="3.5" />
+              <path d="M8 34l10-10 8 7 6-5 8 8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="empty-state-title" id="empty-state-title">No photographs found</h3>
+          <p class="empty-state-text" id="empty-state-text">
+            We couldn't find any images matching your current search or filter criteria.
+          </p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">
+            Reset All Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-content">
+          <p class="section-eyebrow">The Philosophy</p>
+          <h2 class="section-title" id="about-heading">Light, Patience &amp; Perspective</h2>
+          <p class="about-text">
+            LUMINA was conceived as a quiet digital space where photography can breathe without distraction. Every frame in this archive is selected for its interplay of atmosphere, geometry, and emotional resonance.
+          </p>
+          <p class="about-text">
+            From mist-shrouded alpine ridges to brutalist concrete monoliths, our collection celebrates the art of seeing—inviting viewers to pause, inspect every detail in full-screen clarity, and curate their own personal favorites.
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">24</span>
+            <span class="stat-label">Curated Photographs</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">05</span>
+            <span class="stat-label">Visual Categories</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Responsive &amp; Accessible</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <svg class="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="16" cy="16" r="5.5" stroke="currentColor" stroke-width="1.5" />
+            <path d="M16 3v5M16 24v5M3 16h5M24 16h5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-text">LUMINA</span>
+        </a>
+        <p class="footer-desc">
+          A cinematic editorial photography gallery crafted with semantic HTML5, modern CSS3, and modular Vanilla JavaScript.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <h3 class="footer-heading">Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social">
+        <h3 class="footer-heading">Connect</h3>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+            </svg>
+          </a>
+          <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer" aria-label="Unsplash">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M7.5 6.75V0h9v6.75h-9zm9 3.75H24V24H0V10.5h7.5v6.75h9V10.5z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 LUMINA Photography. All rights reserved.</p>
+      <p class="footer-credit">CodeAlpha Frontend Development Internship — Task 1</p>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    aria-hidden="true"
+  >
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+
+    <div class="lightbox-container">
+      <button
+        type="button"
+        class="lightbox-btn lightbox-close"
+        id="lightbox-close"
+        aria-label="Close lightbox (Escape)"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        class="lightbox-btn lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Previous image (Left Arrow)"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <div class="lightbox-img-wrapper">
+          <img
+            src=""
+            alt=""
+            class="lightbox-img"
+            id="lightbox-img"
+          />
+        </div>
+        <figcaption class="lightbox-caption">
+          <div class="lightbox-meta">
+            <span class="lightbox-category" id="lightbox-category"></span>
+            <h2 class="lightbox-title" id="lightbox-title"></h2>
+            <p class="lightbox-location" id="lightbox-location"></p>
+          </div>
+          <div class="lightbox-controls-meta">
+            <span class="lightbox-counter" id="lightbox-counter">1 / 24</span>
+            <button
+              type="button"
+              class="lightbox-fav-btn"
+              id="lightbox-fav-btn"
+              aria-label="Toggle favorite"
+              aria-pressed="false"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+
+      <button
+        type="button"
+        class="lightbox-btn lightbox-next"
+        id="lightbox-next"
+        aria-label="Next image (Right Arrow)"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
